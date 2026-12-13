@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Week01 Day1 - My First Web Page</title>
+    <style>
+        body {
+            background-color: #f4f6f8;
+            font-family: Arial, sans-serif;
+            color: #333333;
+            margin: 40px;
+        }
+
+        h1 {
+            color: #1a5276;
+            text-align: center;
+            border-bottom: 3px solid #1a5276;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #117a65;
+            margin-top: 30px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        .highlight {
+            background-color: #eaf2f8;
+            border-left: 5px solid #1a5276;
+            padding: 10px;
+        }
+
+        #page-title {
+            letter-spacing: 2px;
+        }
+
+        a {
+            color: #1a5276;
+        }
+
+        a:hover {
+            color: #e74c3c;
+        }
+
+        img {
+            border-radius: 8px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid #999999;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #1a5276;
+            color: #ffffff;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eaf2f8;
+        }
+
+        ul {
+            list-style-type: square;
+        }
+
+        ol {
+            list-style-type: upper-roman;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="page-title">My First Web Page</h1>
+    <h2>Week 01 - Day 1</h2>
+    <h3>Learning HTML tags step by step</h3>
+
+    <hr>
+
+    <h2>Paragraphs and Text Formatting</h2>
+    <p>This is my first paragraph. I am learning how a page is built,
+       tag by tag, in a simple order.</p>
+    <p class="highlight">Text can be <b>bold</b>, <i>italic</i>, <u>underlined</u>,
+       <strong>strong</strong>, <em>emphasized</em>, <mark>marked</mark>,
+       <small>small</small>, like H<sub>2</sub>O or 10<sup>2</sup>.</p>
+    <p>Line breaks work like this:<br>new line, same paragraph.</p>
+
+    <hr>
+
+    <h2>Links</h2>
+    <p>My favorite learning site:
+       <a href="https://www.w3schools.com" target="_blank" title="opens in a new tab">W3Schools</a>.
+       Hover the mouse over it to see the link color change.</p>
+
+    <h2>Image</h2>
+    <p>Image tag with <b>src</b>, <b>alt</b> and <b>width</b> attributes:</p>
+    <img src="photo.png" alt="My first generated image" width="300">
+
+    <h2>Audio</h2>
+    <p>Audio tag with the <b>controls</b> attribute:</p>
+    <audio src="#" controls width="320px"></audio>
+    <h2>Video</h2>
+    <p>Video tag with <b>controls</b> and <b>width</b> attributes:</p>
+    <video src="#" controls width="320px"></video>
+
+    <hr>
+
+    <h2>Unordered List</h2>
+    <p>My hobbies (no fixed order):</p>
+    <ul>
+        <li>Cricket</li>
+        <li>Coding practice</li>
+        <li>Reading books</li>
+        <li>Cycling</li>
+    </ul>
+
+    <h2>Ordered List</h2>
+    <p>My evening routine (fixed order):</p>
+    <ol start="1">
+        <li>Finish office work</li>
+        <li>Practice Python for one hour</li>
+        <li>Dinner with family</li>
+        <li>Plan tomorrow</li>
+    </ol>
+
+    <hr>
+
+    <h2>Table</h2>
+    <p>table with <b>table</b>, <b>tr</b>, <b>th</b> and <b>td</b>:</p>
+    <table>
+        <caption>Week 2 Practice Marks</caption>
+        <tr>
+            <th>Day</th>
+            <th>Topic</th>
+        
+        </tr>
+        <tr>
+            <td>Day 1</td>
+            <td>Variables and Operators</td>
+            
+        </tr>
+        <tr>
+            <td>Day 2</td>
+            <td>Functions and Conditions</td>
+            
+        </tr>
+        <tr>
+            <td>Day 3</td>
+            <td>Lists, Loops and Input</td>
+           
+        </tr>
+    </table>
+
+</body>
+</html>
